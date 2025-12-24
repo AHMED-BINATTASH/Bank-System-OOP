@@ -1,0 +1,133 @@
+﻿  BankProject_OOP.cpp
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsString.h(218,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsString.h(241,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsString.h(266,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsString.h(290,35): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsString.h(331,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsString.h(372,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsDate.h(947,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsDate.h(1000,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsDate.h(1006,33): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsDate.h(1016,19): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsDate.h(1021,26): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsUtil.h(64,5): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsUser.h(128,9): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegisterRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'BankProject_OOP.cpp')
+      D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsUser.h(111,9):
+      see declaration of 'clsUser::stLoginRegisterRecord'
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsBankClient.h(366,9): warning C4240: nonstandard extension used: access to 'clsBankClient::stTransferLogData' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'BankProject_OOP.cpp')
+      D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsBankClient.h(142,9):
+      see declaration of 'clsBankClient::stTransferLogData'
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsBankClient.h(27,31): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsTotalBalancesScreen.h(54,60): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsTransferScreen.h(20,20): warning C4244: 'initializing': conversion from 'T' to 'int', possible loss of data
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsTransferScreen.h(20,20): warning C4244:         with
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsTransferScreen.h(20,20): warning C4244:         [
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsTransferScreen.h(20,20): warning C4244:             T=double
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsTransferScreen.h(20,20): warning C4244:         ]
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsTransferScreen.h(23,61): warning C4244: '=': conversion from 'T' to 'int', possible loss of data
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsTransferScreen.h(23,61): warning C4244:         with
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsTransferScreen.h(23,61): warning C4244:         [
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsTransferScreen.h(23,61): warning C4244:             T=double
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsTransferScreen.h(23,61): warning C4244:         ]
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsTransferScreen.h(101,36): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsUpdateRateScreen.h(4,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsCurrencyCalculatorScreen.h(58,38): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsCurrencyCalculatorScreen.h(69,49): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+  clsDeleteClientScreen.cpp
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsString.h(218,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDeleteClientScreen.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsString.h(241,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDeleteClientScreen.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsString.h(266,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDeleteClientScreen.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsString.h(290,35): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDeleteClientScreen.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsString.h(331,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDeleteClientScreen.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsString.h(372,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDeleteClientScreen.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsDate.h(947,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDeleteClientScreen.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsDate.h(1000,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDeleteClientScreen.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsDate.h(1006,33): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDeleteClientScreen.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsDate.h(1016,19): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDeleteClientScreen.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsDate.h(1021,26): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDeleteClientScreen.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsUtil.h(64,5): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'clsDeleteClientScreen.cpp')
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsUser.h(128,9): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegisterRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'clsDeleteClientScreen.cpp')
+      D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsUser.h(111,9):
+      see declaration of 'clsUser::stLoginRegisterRecord'
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsBankClient.h(366,9): warning C4240: nonstandard extension used: access to 'clsBankClient::stTransferLogData' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'clsDeleteClientScreen.cpp')
+      D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsBankClient.h(142,9):
+      see declaration of 'clsBankClient::stTransferLogData'
+  
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsBankClient.h(27,31): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'clsDeleteClientScreen.cpp')
+  
+  Generating Code...
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsBankClient.h(293,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\BankProject_OOP\clsUser.h(264,1): warning C4715: 'clsUser::Save': not all control paths return a value
+  BankProject_OOP.vcxproj -> D:\Programming Notes\Abu-Hadhoud Notes\C++\BankProject_OOP\x64\Debug\BankProject_OOP.exe
